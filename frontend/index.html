@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Profile Analyzer</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <header class="header">
+    <h1>Analyze or <span>Improve Your Profile</span></h1>
+  </header>
+
+  <main class="grid">
+
+    <!-- INPUT PANEL -->
+    <section class="card">
+      <h2>1. Enter Profile Link</h2>
+
+      <div class="type-toggle">
+        <button id="githubBtn" class="active">GitHub</button>
+        <button id="linkedinBtn">LinkedIn</button>
+      </div>
+
+      <label>Profile URL</label>
+      <input id="urlInput" placeholder="https://github.com/username">
+
+      <label>Target Role</label>
+      <input id="roleInput" placeholder="Frontend Developer">
+
+      <label>Focus Feedback On</label>
+      <select id="focusInput">
+        <option>Overall Profile Review</option>
+        <option>Projects Quality</option>
+        <option>Profile Strength</option>
+        <option>ATS Optimization</option>
+      </select>
+
+      <button id="analyzeBtn">Analyze Profile</button>
+    </section>
+
+
+    <!-- OUTPUT PANEL -->
+    <section class="card">
+      <h2>2. AI Feedback Report</h2>
+
+      <div class="result-box">
+        <p>Profile Strength Score</p>
+        <div class="score" id="score">--</div>
+      </div>
+
+      <div class="feedback" id="feedback">
+        Your AI analysis will appear here after submission.
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
